@@ -4,7 +4,7 @@
 
 B.E. Computer Engineering (2025–2029) · GIDC Degree Engineering College, Navsari (GTU) · Available for remote AI/ML & Full-Stack internships
 
-[Portfolio](https://manthan-rajpurohit.online) · [Resume (PDF)](https://manthan-rajpurohit.online/Manthan_Rajpurohit_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manthan-rajpurohit) · [X](https://x.com/Manthansingh26) · [Email](mailto:manthansingh2601@gmail.com)
+[Portfolio](https://manthan-rajpurohit.online) · [Resume (PDF)](https://manthan-rajpurohit.online/Manthan_Rajpurohit_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manthan-rajpurohit) · [X](https://x.com/madebymanthan) · [Email](mailto:manthansingh2601@gmail.com)
 
 ## About & Experience
 
